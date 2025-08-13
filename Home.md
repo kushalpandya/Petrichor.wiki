@@ -17,7 +17,6 @@ This guide will help you get started with setting up Petrichor!
   - [Player Controls](#player-controls)
 - [Track Views and Layouts](#track-views-and-layouts)
   - [View Types](#view-types)
-  - [Sorting Tracks](#sorting-tracks)
   - [Context Menu Actions](#context-menu-actions)
 - [Settings](#settings)
   - [General Settings](#general-settings)
