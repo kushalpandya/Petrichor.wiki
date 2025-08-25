@@ -152,7 +152,7 @@ ability to;
 - Adding track to favorites by clicking ⭐
 - Opening current playback queue
 
-<img width="1209" height="124" alt="SCR-20250812-rnfn" src="https://github.com/user-attachments/assets/3b141245-d765-4d0f-b544-40d1b37ab40b" />
+<img width="1209" alt="SCR-20250812-rnfn" src="https://github.com/user-attachments/assets/3b141245-d765-4d0f-b544-40d1b37ab40b" />
 
 
 The playback can also be controlled via keyboard shortcuts as follows;
@@ -160,10 +160,10 @@ The playback can also be controlled via keyboard shortcuts as follows;
 - <kbd>Space</kbd> - Play/Pause
 - <kbd>⌘</kbd>+<kbd>→</kbd> - Next track
 - <kbd>⌘</kbd>+<kbd>←</kbd> - Previous track
-- <kbd>→</kbd> - Seek Forward
-- <kbd>←</kbd> - Seek Backward
-- <kbd>↑</kbd> - Increase Volume
-- <kbd>↓</kbd> - Decrease Volume
+- <kbd>⇧</kbd>+<kbd>⌘</kbd>+<kbd>→</kbd> - Seek Forward
+- <kbd>⇧</kbd>+<kbd>⌘</kbd><kbd>←</kbd> - Seek Backward
+- <kbd>⌘</kbd>+<kbd>↑</kbd> - Increase Volume
+- <kbd>⌘</kbd>+<kbd>↓</kbd> - Decrease Volume
 
 ## Track Views and Layouts
 
