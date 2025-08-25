@@ -33,21 +33,14 @@ This guide will help you get started with setting up Petrichor!
 ### Installing via Homebrew (recommended)
 
 ```bash
-# Add the tap
-brew tap kushalpandya/tap
-
-# Install Petrichor
 brew install --cask petrichor
 ```
 
-> **Note:** Once a stable release is ready, Petrichor will be available through the official Homebrew repository.
-
 ### Manual Installation
 
-1. Visit the [Releases](https://github.com/kushalpandya/Petrichor/releases) page
-2. Download and open the `.dmg` file
-3. Drag the Petrichor app icon to your Applications folder
-4. Right-click on Petrichor in Applications and select "Open" for the first launch
+- Go to [Releases](https://github.com/kushalpandya/Petrichor/releases) and download the latest `.dmg`.
+- Open the it and drag the app icon into the Applications folder.
+- In Applications, right-click **Petrichor > Open**.
 
 <img width="769" height="529" alt="SCR-20250812-qhqg" src="https://github.com/user-attachments/assets/86c0ed30-29c6-45b4-ae25-15980858e789" />
 
