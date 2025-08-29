@@ -30,17 +30,17 @@ This guide will help you get started with setting up Petrichor!
 - **macOS 14.0** (Sonoma) or later
 - Apple Silicon (M1/M2/M3) or Intel processor
 
-### Installing via Homebrew (recommended)
-
-```bash
-brew install --cask petrichor
-```
-
 ### Manual Installation
 
 - Go to [Releases](https://github.com/kushalpandya/Petrichor/releases) and download the latest `.dmg`.
 - Open the it and drag the app icon into the Applications folder.
 - In Applications, right-click **Petrichor > Open**.
+
+### Installing via Homebrew
+
+```bash
+brew install --cask petrichor
+```
 
 <img width="769" height="529" alt="SCR-20250812-qhqg" src="https://github.com/user-attachments/assets/86c0ed30-29c6-45b4-ae25-15980858e789" />
 
