@@ -6,8 +6,8 @@ This guide will help you get started with setting up Petrichor!
 
 - [Installation](#installation)
   - [System Requirements](#system-requirements)
-  - [Installing via Homebrew](#installing-via-homebrew)
   - [Manual Installation](#manual-installation)
+  - [Installing via Homebrew](#installing-via-homebrew)
 - [Adding Music Folders](#adding-music-folders)
 - [Getting Familiar with the Interface](#getting-familiar-with-the-interface)
   - [Home Tab](#home-tab)
