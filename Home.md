@@ -2,6 +2,8 @@
 
 This guide will help you get started with setting up Petrichor!
 
+**Note:** Screenshots may be outdated, but overall feature details are still kept up-to-date.
+
 ## Table of Contents
 
 - [Installation](#installation)
@@ -15,8 +17,8 @@ This guide will help you get started with setting up Petrichor!
   - [Playlists Tab](#playlists-tab)
   - [Folders Tab](#folders-tab)
   - [Player Controls](#player-controls)
-- [Track Views and Layouts](#track-views-and-layouts)
-  - [View Types](#view-types)
+- [Tracks View](#tracks-view)
+  - [Customizing Columns & Layout](#customizing-columns--layout)
   - [Context Menu Actions](#context-menu-actions)
 - [Settings](#settings)
   - [General Settings](#general-settings)
@@ -28,7 +30,7 @@ This guide will help you get started with setting up Petrichor!
 ### System Requirements
 
 - **macOS 14.0** (Sonoma) or later
-- Apple Silicon (M1/M2/M3) or Intel processor
+- Apple Silicon (M series chips) or Intel processor
 
 ### Manual Installation
 
@@ -42,7 +44,7 @@ This guide will help you get started with setting up Petrichor!
 brew install --cask petrichor
 ```
 
-<img width="769" height="529" alt="SCR-20250812-qhqg" src="https://github.com/user-attachments/assets/86c0ed30-29c6-45b4-ae25-15980858e789" />
+<img width="769" alt="SCR-20250812-qhqg" src="https://github.com/user-attachments/assets/86c0ed30-29c6-45b4-ae25-15980858e789" />
 
 ## Adding Music Folders
 
@@ -51,7 +53,7 @@ Petrichor supports MP3, M4A, WAV, AAC, AIFF, and FLAC file formats.
 When you launch Petrichor for the first time, you'll be presented with a view
 to add Folders to library using `Add Music Folder` button
 
-<img width="734" height="752" alt="SCR-20250812-qgph" src="https://github.com/user-attachments/assets/92216190-6238-40a8-bf19-0317e9ee1ba6" />
+<img width="734" alt="SCR-20250812-qgph" src="https://github.com/user-attachments/assets/92216190-6238-40a8-bf19-0317e9ee1ba6" />
 
 Once the folder(s) are added, app will start scanning your folders where it;
 
@@ -60,12 +62,12 @@ Once the folder(s) are added, app will start scanning your folders where it;
 - Sets up music database with the extracted information
 - Finally, loads up music library at the end of scanning
 
-<img width="629" height="631" alt="SCR-20250812-qgvk" src="https://github.com/user-attachments/assets/e2e138f6-2ef6-4f17-84dc-4a2eb9c34270" />
+<img width="629" alt="SCR-20250812-qgvk" src="https://github.com/user-attachments/assets/e2e138f6-2ef6-4f17-84dc-4a2eb9c34270" />
 
 In case your folders include files that are not supported by Petrichor yet or failures
 to scan certain files, app will notify you about the same at the end of scanning.
 
-<img width="521" height="310" alt="SCR-20250812-qirs" src="https://github.com/user-attachments/assets/06f15c5c-0c8a-4dcf-9d57-f9078ff48565" />
+<img width="590" alt="image" src="https://github.com/user-attachments/assets/c44ab6e6-29a7-4873-8f61-c2d158f040b4" />
 
 ## Getting Familiar with the Interface
 
@@ -82,7 +84,7 @@ The Home tab is your music dashboard, featuring:
 - Albums - List of individual Albums
 - Pinned items - Anything you've pinned to Home, by default you'll see some of the playlists pinned here
 
-<img width="391" height="569" alt="SCR-20250812-qkgn" src="https://github.com/user-attachments/assets/53501ef3-d1f4-4a2d-a8b6-a61e6bf974c1" />
+<img width="391" alt="SCR-20250812-qkgn" src="https://github.com/user-attachments/assets/53501ef3-d1f4-4a2d-a8b6-a61e6bf974c1" />
 
 ### Library Tab
 
@@ -110,7 +112,7 @@ The Playlists tab provides you ability to create custom playlists, additionally,
 - **Top 25 Most Played** - Your most frequently played songs (5+ plays)
 - **Top 25 Recently Played** - Songs played in the last week
 
-<img width="375" height="569" alt="SCR-20250812-qmxw" src="https://github.com/user-attachments/assets/01124523-270c-41f5-a181-8e0689991e0c" />
+<img width="375" alt="SCR-20250812-qmxw" src="https://github.com/user-attachments/assets/01124523-270c-41f5-a181-8e0689991e0c" />
 
 #### Creating Playlists
 
@@ -122,7 +124,7 @@ To create custom
 
 - You can add multiple tracks by searching using various keywords and adding tracks
 
-<img width="696" height="795" alt="SCR-20250812-qofv" src="https://github.com/user-attachments/assets/804f2c5c-f520-4f62-9618-0c7bc61dbc14" />
+<img width="696" alt="SCR-20250812-qofv" src="https://github.com/user-attachments/assets/804f2c5c-f520-4f62-9618-0c7bc61dbc14" />
 
 ### Folders Tab
 
@@ -158,15 +160,17 @@ The playback can also be controlled via keyboard shortcuts as follows;
 - <kbd>⌘</kbd>+<kbd>↑</kbd> - Increase Volume
 - <kbd>⌘</kbd>+<kbd>↓</kbd> - Decrease Volume
 
-## Track Views and Layouts
+## Tracks View
 
-### View Types
+### Customizing Columns & Layout
 
-Petrichor offers three layouts for listing tracks;
+You can hide/show columns by right-clicking column headers, and can also rearrange columns by dragging around the header of that column:
 
-- **Table** - Multi-column table layout with support for sorting by columns along with rearranging and toggling columns.
-- **List** - Basic list showing essential track information with ability to sort list alphabetically.
-- **Grid** - Grid of tracks with focus on large album art showing basic track details.
+<img width="1165" alt="Tracks View Header Context Menu" src="https://github.com/user-attachments/assets/a23c63a3-4f20-4b4b-b165-7f0449e7b609" />
+
+You can order tracks by different attributes and even expand or collapse rows (collapsing hides album art) using menu in the header:
+
+<img width="1315" alt="Tracks View Sorting and Sizing" src="https://github.com/user-attachments/assets/c94a1cf8-f388-40bd-8636-03da93d7b079" />
 
 ### Context Menu Actions
 
@@ -181,7 +185,7 @@ Right-click any track to access:
 - **Add to playlist** - Add track to selected playlist
 - **Add/remove to/from Favorites** - Adding track to (or remove from) Favorites
 
-<img width="859" height="658" alt="SCR-20250812-rswq" src="https://github.com/user-attachments/assets/ff4751e6-5f1a-4315-90a9-41e93b7933f6" />
+<img width="859" alt="SCR-20250812-rswq" src="https://github.com/user-attachments/assets/ff4751e6-5f1a-4315-90a9-41e93b7933f6" />
 
 ## Settings
 
