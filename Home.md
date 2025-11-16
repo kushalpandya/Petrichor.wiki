@@ -17,6 +17,7 @@ This guide will help you get started with setting up Petrichor!
   - [Playlists Tab](#playlists-tab)
   - [Folders Tab](#folders-tab)
   - [Player Controls](#player-controls)
+  - [Equalizer](#equalizer)
 - [Tracks View](#tracks-view)
   - [Customizing Columns & Layout](#customizing-columns--layout)
   - [Context Menu Actions](#context-menu-actions)
@@ -48,7 +49,7 @@ brew install --cask petrichor
 
 ## Adding Music Folders
 
-Petrichor supports MP3, M4A, WAV, AAC, AIFF, and FLAC file formats.
+Petrichor supports over 20 audio file formats and should handle most of your audio files without problems.
 
 When you launch Petrichor for the first time, you'll be presented with a view
 to add Folders to library using `Add Music Folder` button
@@ -148,6 +149,21 @@ ability to;
 - Opening current playback queue
 
 <img width="1209" alt="SCR-20250812-rnfn" src="https://github.com/user-attachments/assets/3b141245-d765-4d0f-b544-40d1b37ab40b" />
+
+### Equalizer
+
+You can control audio effects using Equalizer, and it can be opened from Window menu of the app, or by pressing keyboard shortcut <kbd>⌘</kbd>+<kbd>⌥</kbd>+<kbd>E</kbd>.
+
+The Equalizer includes support for;
+
+- Adjustable Preamp
+- 10-band gain values
+- Stereo Widening
+- Includes 23 presents
+
+Besides presents, you can also maintain a custom setting of gains as you like.
+
+<img width="612" alt="Equalizer UI" src="https://github.com/user-attachments/assets/dbe26bcd-acf9-488e-86dc-f81ce244944e" />
 
 
 The playback can also be controlled via keyboard shortcuts as follows;
