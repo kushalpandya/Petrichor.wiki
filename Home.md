@@ -2,29 +2,37 @@
 
 This guide will help you get started with setting up Petrichor!
 
-**Note:** Screenshots may be outdated, but overall feature details are still kept up-to-date.
-
 ## Table of Contents
 
-- [Installation](#installation)
-  - [System Requirements](#system-requirements)
-  - [Manual Installation](#manual-installation)
-  - [Installing via Homebrew](#installing-via-homebrew)
-- [Adding Music Folders](#adding-music-folders)
-- [Getting Familiar with the Interface](#getting-familiar-with-the-interface)
-  - [Home Tab](#home-tab)
-  - [Library Tab](#library-tab)
-  - [Playlists Tab](#playlists-tab)
-  - [Folders Tab](#folders-tab)
-  - [Player Controls](#player-controls)
-  - [Equalizer](#equalizer)
-- [Tracks View](#tracks-view)
-  - [Customizing Columns & Layout](#customizing-columns--layout)
-  - [Context Menu Actions](#context-menu-actions)
-- [Settings](#settings)
-  - [General Settings](#general-settings)
-  - [Library Settings](#library-settings)
-  - [About](#about)
+- [Petrichor](#petrichor)
+  - [Table of Contents](#table-of-contents)
+  - [Installation](#installation)
+    - [System Requirements](#system-requirements)
+    - [Manual Installation](#manual-installation)
+    - [Installing via Homebrew](#installing-via-homebrew)
+  - [Adding Music Folders](#adding-music-folders)
+  - [Getting Familiar with the Interface](#getting-familiar-with-the-interface)
+    - [Home Tab](#home-tab)
+    - [Library Tab](#library-tab)
+    - [Playlists Tab](#playlists-tab)
+      - [Creating Playlists](#creating-playlists)
+      - [Importing \& Exporting Playlists](#importing--exporting-playlists)
+    - [Folders Tab](#folders-tab)
+    - [Player Controls](#player-controls)
+    - [Track Info \& Lyrics](#track-info--lyrics)
+    - [Equalizer](#equalizer)
+  - [Tracks View](#tracks-view)
+    - [Customizing Columns \& Layout](#customizing-columns--layout)
+    - [Sort \& Display Options](#sort--display-options)
+    - [Context Menu Actions](#context-menu-actions)
+    - [Multi-Select](#multi-select)
+  - [Settings](#settings)
+    - [General Settings](#general-settings)
+    - [Library Settings](#library-settings)
+    - [Online Settings](#online-settings)
+    - [About](#about)
+  - [Keyboard Shortcuts](#keyboard-shortcuts)
+  - [Getting Help](#getting-help)
 
 ## Installation
 
@@ -36,7 +44,7 @@ This guide will help you get started with setting up Petrichor!
 ### Manual Installation
 
 - Go to [Releases](https://github.com/kushalpandya/Petrichor/releases) and download the latest `.dmg`.
-- Open the it and drag the app icon into the Applications folder.
+- Open it and drag the app icon into the Applications folder.
 - In Applications, right-click **Petrichor > Open**.
 
 ### Installing via Homebrew
@@ -45,198 +53,237 @@ This guide will help you get started with setting up Petrichor!
 brew install --cask petrichor
 ```
 
-<img width="769" alt="SCR-20250812-qhqg" src="https://github.com/user-attachments/assets/86c0ed30-29c6-45b4-ae25-15980858e789" />
+<img width="769" alt="Petrichor installer" src="images/manual-installation.png" />
 
 ## Adding Music Folders
 
-Petrichor supports over 20 audio file formats and should handle most of your audio files without problems.
+Petrichor supports 20+ audio file formats — MP3, AAC/M4A, ALAC, FLAC, WAV, AIFF, Ogg Vorbis, Opus, Monkey's Audio (APE), Musepack, WavPack, DSD, and more — and should handle most of your audio files without problems.
 
-When you launch Petrichor for the first time, you'll be presented with a view
-to add Folders to library using `Add Music Folder` button
+When you launch Petrichor for the first time, you'll be presented with a view to add Folders to your library using the `Add Music Folder` button.
 
-<img width="734" alt="SCR-20250812-qgph" src="https://github.com/user-attachments/assets/92216190-6238-40a8-bf19-0317e9ee1ba6" />
+<img width="734" alt="First launch - add music folder" src="https://github.com/user-attachments/assets/92216190-6238-40a8-bf19-0317e9ee1ba6" />
 
-Once the folder(s) are added, app will start scanning your folders where it;
+Once the folder(s) are added, the app will start scanning your folders where it;
 
 - Scans through all the available tracks, identifying supported ones
 - Extracts metadata including title, artist, album, genre, year, and album artwork
-- Sets up music database with the extracted information
-- Finally, loads up music library at the end of scanning
+- Sets up the music database with the extracted information
+- Loads up your music library at the end of scanning
 
-<img width="629" alt="SCR-20250812-qgvk" src="https://github.com/user-attachments/assets/e2e138f6-2ef6-4f17-84dc-4a2eb9c34270" />
+Starting from v1.4, the initial scan runs in the background so the app is ready to use almost immediately on first launch — your library will keep growing as more tracks are processed.
 
-In case your folders include files that are not supported by Petrichor yet or failures
-to scan certain files, app will notify you about the same at the end of scanning.
+<img width="629" alt="Scanning library" src="https://github.com/user-attachments/assets/e2e138f6-2ef6-4f17-84dc-4a2eb9c34270" />
 
-<img width="590" alt="image" src="https://github.com/user-attachments/assets/c44ab6e6-29a7-4873-8f61-c2d158f040b4" />
+In case your folders include files that are not yet supported by Petrichor or some tracks failed to scan, the app will notify you about it at the end of scanning.
+
+<img width="590" alt="Unsupported files notification" src="https://github.com/user-attachments/assets/c44ab6e6-29a7-4873-8f61-c2d158f040b4" />
 
 ## Getting Familiar with the Interface
 
-Once you're presented with your music library at the end of scanning your folders, you'll
-see app window that includes various elements.
+Once you're presented with your music library at the end of scanning your folders, you'll see the app window that includes various elements.
 
 ### Home Tab
 
 The Home tab is your music dashboard, featuring:
 
-- Discover - Contains list of tracks you've never played (or played a long time ago)
-- Tracks - List of all the tracks present in your library
-- Artists - List of individual Artists
-- Albums - List of individual Albums
-- Pinned items - Anything you've pinned to Home, by default you'll see some of the playlists pinned here
+- **Discover** — A rotating set of tracks you've never played (or played a long time ago). You can refresh this list manually any time using the refresh icon next to the section title, or rely on the automatic refresh interval set in [Library settings](#library-settings).
+- **Tracks** — A list of all the tracks present in your library
+- **Artists** — A flat listing of every artist
+- **Albums** — A flat listing of every album
+- **Pinned items** — Anything you've pinned to Home. By default you'll see some of the playlists pinned here, but you can pin individual artists, albums, decades, genres, or playlists from their context menus.
 
-<img width="391" alt="SCR-20250812-qkgn" src="https://github.com/user-attachments/assets/53501ef3-d1f4-4a2d-a8b6-a61e6bf974c1" />
+![Home tab](images/home-tab.png)
 
 ### Library Tab
 
-The Library tab provides organized view to access to your music, here you have more granular
-access to your tracks by categorizing it using various categories like following;
+The Library tab provides an organized view of your music. Here you have more granular access to your tracks by categorizing them using one of the following:
 
-- **Artists** - All artists in your library
-- **Albums** - Complete album listing
-- **Genres** - Music organized by genre
-- **Years** - Browse by release year
-- **Decades** - Group by decade
-- **Composers** - Classical music organization
+- **Artists** — All artists in your library
+- **Albums** — Complete album listing, with sorting by year or date added
+- **Genres** — Music organized by genre
+- **Years** — Browse by release year
+- **Decades** — Group by decade
+- **Composers** — Classical music organization
 
-You can filter list of items, or pin them to home by right clicking any item
+Switch between categories using the picker in the top-left of the sidebar. You can filter the list of items, or pin them to Home by right-clicking any item in the sidebar.
 
-
-![Library Sidebar](https://github.com/user-attachments/assets/497b1948-734e-4ccb-9c4a-47d1030047eb)
+![Library tab](images/library-tab.png)
 
 ### Playlists Tab
 
-The Playlists tab provides you ability to create custom playlists, additionally, it includes
-3 specialized playlists by default;
+The Playlists tab lets you create and manage your own playlists. Out of the box, it includes three specialized smart playlists:
 
-- **Favorites** - Tracks you've marked with a ⭐
-- **Top 25 Most Played** - Your most frequently played songs (5+ plays)
-- **Top 25 Recently Played** - Songs played in the last week
+- **Favorites** — Tracks you've marked with a ⭐
+- **Top 25 Most Played** — Your most frequently played songs
+- **Top 25 Recently Played** — Songs you've played in the last week
 
-<img width="375" alt="SCR-20250812-qmxw" src="https://github.com/user-attachments/assets/01124523-270c-41f5-a181-8e0689991e0c" />
+![Playlists tab](images/playlists-tab.png)
 
 #### Creating Playlists
 
-To create custom
+To create a custom playlist:
 
 1. Click the **"+"** button in the Playlists section
-2. Provide playlist name in the dialog that shows up
-3. Click `Add songs` button and then once sheet opens, search for tracks you want to add.
+2. Provide a playlist name in the dialog that shows up
+3. Click `Add songs` and search for tracks you want to add — you can add multiple tracks by searching using various keywords and adding them one by one
 
-- You can add multiple tracks by searching using various keywords and adding tracks
+<img width="696" alt="Create playlist sheet" src="https://github.com/user-attachments/assets/804f2c5c-f520-4f62-9618-0c7bc61dbc14" />
 
-<img width="696" alt="SCR-20250812-qofv" src="https://github.com/user-attachments/assets/804f2c5c-f520-4f62-9618-0c7bc61dbc14" />
+#### Importing & Exporting Playlists
+
+Petrichor can import and export `.m3u` / `.m3u8` playlists. The actions are available from the **File** menu, and from the `…` (more) menu next to a custom playlist in the sidebar. Imported playlists with relative track paths are resolved against your watched library folders.
 
 ### Folders Tab
 
-If your music files are organized via a specific folder structure and you prefer
-to browse it via the same, you can do that from Folders tab.
+If your music files are organized in a specific folder structure and you'd prefer to browse them that way, you can do so from the Folders tab.
 
-> **Note:** The Folders tab is hidden by default. Enable it via **View → Show Folders Tab**
+> **Note:** The Folders tab can be hidden via **Settings → General → Show folders tab in main window** if you prefer a cleaner toolbar.
 
-Your added folders are directly accessible from the sidebar and can be expanded on click,
-in case a folder includes tracks list, it'll show up when that folder itself is selected.
+Your added folders are directly accessible from the sidebar and can be expanded on click. When a folder includes tracks directly, they show up when that folder is selected.
 
-![Folders Tab](https://github.com/user-attachments/assets/1a812091-9a26-4746-883a-2f00568be2bf)
+![Folders tab](images/folders-tab.png)
 
 ### Player Controls
 
-The player bar at the bottom provides traditional playback controls along with
-ability to;
+The player bar at the bottom provides traditional playback controls along with the ability to:
 
-- Wiew track information by clicking album art
-- Adding track to favorites by clicking ⭐
-- Opening current playback queue
+- View track information by clicking the album art (opens the [Track Info & Lyrics](#track-info--lyrics) sidebar)
+- Toggle favorite for the playing track by clicking the ⭐
+- Open the current playback queue
+- Toggle shuffle and repeat (off / repeat one / repeat all)
 
-<img width="1209" alt="SCR-20250812-rnfn" src="https://github.com/user-attachments/assets/3b141245-d765-4d0f-b544-40d1b37ab40b" />
+![Player bar](images/player-bar.png)
+
+### Track Info & Lyrics
+
+Clicking the album art on the player bar — or **Show Info** from a track's context menu — opens the Track Info sidebar. It surfaces metadata like album, album artist, track number, disc number, genre, composer, release date, lossless format details, and your favorite state. If the playing track has lyrics — either embedded in the file or available as a sidecar `.lrc` / `.srt` file — they show up in this sidebar as well, and synchronized lyrics scroll along with playback.
+
+Starting from v1.4, Petrichor can also fetch lyrics from the internet automatically when none are embedded. Toggle this from [Online settings](#online-settings).
+
+| Track Information | Lyrics |
+|---|---|
+| ![Track info sidebar](images/track-info.png) | ![Lyrics](images/track-lyrics.png) |
 
 ### Equalizer
 
-You can control audio effects using Equalizer, and it can be opened from Window menu of the app, or by pressing keyboard shortcut <kbd>⌘</kbd>+<kbd>⌥</kbd>+<kbd>E</kbd>.
+Audio effects are controlled from the Equalizer, which can be opened from the **Window** menu or via <kbd>⌘</kbd>+<kbd>⌥</kbd>+<kbd>E</kbd>.
 
-The Equalizer includes support for;
+The Equalizer includes:
 
-- Adjustable Preamp
-- 10-band gain values
-- Stereo Widening
-- Includes 23 presents
+- An adjustable Preamp
+- A 10-band parametric EQ (32 Hz – 16 kHz)
+- A Stereo Widening effect
+- 23 built-in presets
 
-Besides presents, you can also maintain a custom setting of gains as you like.
+Beyond the presets, you can save and tweak a custom configuration of gains. Petrichor remembers whether the EQ was enabled across app relaunches.
 
-<img width="612" alt="Equalizer UI" src="https://github.com/user-attachments/assets/dbe26bcd-acf9-488e-86dc-f81ce244944e" />
-
-
-The playback can also be controlled via keyboard shortcuts as follows;
-
-- <kbd>Space</kbd> - Play/Pause
-- <kbd>⌘</kbd>+<kbd>→</kbd> - Next track
-- <kbd>⌘</kbd>+<kbd>←</kbd> - Previous track
-- <kbd>⇧</kbd>+<kbd>⌘</kbd>+<kbd>→</kbd> - Seek Forward
-- <kbd>⇧</kbd>+<kbd>⌘</kbd><kbd>←</kbd> - Seek Backward
-- <kbd>⌘</kbd>+<kbd>↑</kbd> - Increase Volume
-- <kbd>⌘</kbd>+<kbd>↓</kbd> - Decrease Volume
+![Equalizer UI](images/equalizer.png)
 
 ## Tracks View
 
 ### Customizing Columns & Layout
 
-You can hide/show columns by right-clicking column headers, and can also rearrange columns by dragging around the header of that column:
+You can hide or show columns by right-clicking the column headers, and rearrange columns by dragging them around. Available columns include `#`, `★` (favorite), `Disc`, `Filename`, `Title`, `Artist`, `Genre`, `Album`, `Year`, `Composer`, `Date Added`, and `Duration`.
 
-<img width="1165" alt="Tracks View Header Context Menu" src="https://github.com/user-attachments/assets/a23c63a3-4f20-4b4b-b165-7f0449e7b609" />
+![Column header context menu](images/column-header-menu.png)
 
-You can order tracks by different attributes and even expand or collapse rows (collapsing hides album art) using menu in the header:
+### Sort & Display Options
 
-<img width="1315" alt="Tracks View Sorting and Sizing" src="https://github.com/user-attachments/assets/c94a1cf8-f388-40bd-8636-03da93d7b079" />
+The sort/display button on the top-right of the tracks header lets you change how the list is sorted (by title, artist, album, year, duration, date added, favorite, etc.), the sort order (ascending or descending), and the row size (Expanded — with album art — or Compact).
+
+![Sort and display options](images/sort-display-menu.png)
 
 ### Context Menu Actions
 
 Right-click any track to access:
 
-- **Play** - Playing the track
-- **Play Next** - Queue track after current
-- **Add to Queue** - Add to end of playback queue
-- **Show info** - View track details in the sidebar
-- **Reveal in Finder** - Open Finder and view track file
-- **Go to** - Pin-point selected to list of tracks in Library tab based on selected context
-- **Add to playlist** - Add track to selected playlist
-- **Add/remove to/from Favorites** - Adding track to (or remove from) Favorites
+- **Play** — Play the track immediately
+- **Play Next** — Queue the track right after the currently playing one
+- **Add to Queue** — Add to the end of the playback queue
+- **Show Info** — View track details in the sidebar
+- **Reveal in Finder** — Open Finder and select the track file
+- **Go to** — Jump to the selected track in the Library tab based on chosen context (artist, album, etc.)
+- **Add to Playlist** — Add the track to a selected playlist
+- **Add to Favorites** / **Remove from Favorites** — Toggle favorite state
 
-<img width="859" alt="SCR-20250812-rswq" src="https://github.com/user-attachments/assets/ff4751e6-5f1a-4315-90a9-41e93b7933f6" />
+![Track context menu](images/track-context-menu.png)
+
+### Multi-Select
+
+You can multi-select tracks in any list (with <kbd>⌘</kbd>+click for individual selection or <kbd>⇧</kbd>+click for range selection) and apply actions like adding to playlists, queueing, or favoriting in bulk via the right-click menu.
 
 ## Settings
 
-Access settings via **Petrichor → Settings** or <kbd>⌘</kbd>+<kbd>,</kbd>
+Access settings via **Petrichor → Settings…** or <kbd>⌘</kbd>+<kbd>,</kbd>
 
 ### General Settings
 
-- **Behaviour**
-  - **Start at Login** - Start Petrichor when macOS starts
-  - **Keep running in menubar on close** - Keep Petrichor running in the background even when app window is closed
-  - **Hide duplicate songs** - Prevent duplicate tracks from showing up in library
-  - **Check for updates automatically** - Keep Petrichor up-to-date with new releases
+![General settings](images/settings-general.png)
+
+- **Behavior**
+  - **Start at login** — Start Petrichor when macOS starts
+  - **Keep running in menubar on close** — Keep Petrichor running in the background even when the app window is closed
+  - **Hide duplicate songs** — Prevent duplicate tracks from showing up in the library (requires app relaunch)
+  - **Check for updates automatically** — Keep Petrichor up-to-date with new releases
 - **Appearance**
-  - **Color mode** - Set dark mode to be manual or automatic
-  - **Show folders tab in main window** - Show Folders tab to browse library using folder structure as present in filesystem
-- **Library**
-  - **Auto-scan library every** - Auto-scan added library folders for updates based on selected intervals
-  - **Refresh Discover every** - Refresh songs showed in Discover section based on selected intervals
-  - **Number of Discover tracks** - Total tracks to include in Discover section
+  - **Color mode** — Light, Dark, or Auto (follows system)
+  - **Show folders tab in main window** — Show or hide the Folders tab in the toolbar
+  - **Use album artwork colors in backgrounds** — Tint backgrounds (e.g. playlist headers, the player bar) with colors derived from the active album artwork
 
 ### Library Settings
 
-Adding or removing library folders, refreshing added folders or reset library data
+![Library settings](images/settings-library.png)
+
+- **Discover & Scanning**
+  - **Refresh added folders for changes** — How often Petrichor re-scans watched folders for new/changed files (e.g. on app launch, every hour, daily, manually)
+  - **Refresh Discover tracks** — How often the Discover list rotates
+  - **Number of Discover tracks** — Total tracks to include in the Discover section
+- **Watched Folders**
+  - **Refresh added library folders for updates** — Manually trigger a rescan of all watched folders. Hold <kbd>⌘</kbd> while clicking **Refresh** on an individual folder to force a full metadata rescan.
+  - **Optimize library database** — Compact and re-index the underlying database for faster queries
+  - **Folders (n)** — Expand to see and manage every watched folder. Use **Add Folder** to add a new one, or use the row-level controls to refresh or remove a single folder.
+  - **Reset all library data** — Wipe the library database and start over
+
+### Online Settings
+
+![Online settings](images/settings-online.png)
+
+- **Last.fm**
+  - Connect your Last.fm account to enable scrobbling
+  - **Enable scrobbling** — Submit plays to Last.fm as you listen
+  - **Sync favorites as Loved tracks** — Mirror Petrichor's favorites with Last.fm "Loved" status
+- **Lyrics & Metadata**
+  - **Fetch lyrics from internet when unavailable** — Automatically download lyrics for tracks that don't have embedded or sidecar lyrics
+  - **Fetch artist image and bio from internet** — Pull artist artwork and biographies for richer artist views
 
 ### About
 
 View app information:
 
-- Current version and build number
-- Library statistics
-- Useful links
+- Current version and build
+- Library statistics (folders, tracks, artists, albums, total duration)
+- Useful links — Website, Help, License, App Data, Acknowledgements
+
+![About](images/settings-about.png)
+
+## Keyboard Shortcuts
+
+Playback can be controlled via these keyboard shortcuts (also discoverable in the **Playback** menu):
+
+- <kbd>Space</kbd> — Play / Pause
+- <kbd>⌘</kbd>+<kbd>→</kbd> — Next track
+- <kbd>⌘</kbd>+<kbd>←</kbd> — Previous track
+- <kbd>⇧</kbd>+<kbd>⌘</kbd>+<kbd>→</kbd> — Seek forward
+- <kbd>⇧</kbd>+<kbd>⌘</kbd>+<kbd>←</kbd> — Seek backward
+- <kbd>⌘</kbd>+<kbd>↑</kbd> — Increase volume
+- <kbd>⌘</kbd>+<kbd>↓</kbd> — Decrease volume
+- <kbd>⌘</kbd>+<kbd>⌥</kbd>+<kbd>E</kbd> — Open Equalizer
+- <kbd>⌘</kbd>+<kbd>,</kbd> — Open Settings
+- <kbd>⌘</kbd>+<kbd>W</kbd> — Close window (app keeps running in the menubar if enabled)
 
 ## Getting Help
 
-- [**GitHub Issues**](https://github.com/kushalpandya/Petrichor/issues) - Report bugs or request features
-- [**Discussions**](https://github.com/kushalpandya/Petrichor/discussions) - Join the community conversation or ask questions about the app
+- [**GitHub Issues**](https://github.com/kushalpandya/Petrichor/issues) — Report bugs or request features
+- [**Discussions**](https://github.com/kushalpandya/Petrichor/discussions) — Join the community conversation or ask questions about the app
 
-_Last updated for Petrichor version 1.0.0_
+_Last updated for Petrichor version 1.5_
